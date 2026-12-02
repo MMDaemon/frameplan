@@ -2,6 +2,14 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.2.588 (2026-12-02)
+
+- **Alerts you've finished disappear** from Events and Right now and no longer count as something you need (#38).
+- **Companion weapons** (Verglas, Deth Machine Rifle …) are no longer listed as Primary weapons: they count with your companions, on the Overview and under the Foundry's Companion filter (#40). For one week the Overview's "this week" gain shows them once as new companions.
+- **Mods that can't be obtained any more** get their own last group, "No longer obtainable", apart from the farmable ones; they're left out of the Endo and Credits the goal takes, and Display's "Show what can't be had any more" hides them (#41).
+- **Resource bars** in an item's costs line up across all rows (#39).
+- **Void Fissures** update a minute after the last fissure of a kind runs out, instead of up to 15 minutes later, so the Relics and Rotations pages no longer show "no open fissure" while the game has them (#37).
+
 ## 2026.11.28.583 (2026-12-02)
 
 ### Fix from your feedback
