@@ -2,6 +2,11 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.11.28.583 (2026-12-02)
+
+### Fix from your feedback
+- Nightwave: a daily act no longer shows as done just because you completed the same act earlier in the week (#25). The game keeps one entry per act and only knows the week, so Frameplan now remembers each daily when it first sees it. It counts as done once the game records a new completion. If you had already done it that week when Frameplan first saw it, it says "Maybe done", and you can tick it off yourself in its details.
+
 ## 2026.11.28.580 (2026-11-28)
 
 ### Fixes from your feedback
