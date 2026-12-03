@@ -2,6 +2,27 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.3.591 (2026-12-03)
+
+### New: a Collectibles menu
+- **Cosmetics, Decorations, Lore & Codex** now have a menu group of their own, sorted by how a thing is used: worn on your gear, placed in your ship, or used in its own mode or device.
+- **Decorations** (new page): every ship decoration — trophies, figures and Floofs, Prex cards, Ayatan sculptures, posters, plants, a region's furniture — with what you own and where to get the rest.
+- **Cosmetics**: grouped by where they are worn (Warframe look, Weapons, Operator & Drifter, Companions & vehicles, Colours, Profile & UI), chips by how they are had (Drops, Syndicates & vendors, Nightwave, Events, Conclave, Quests & bosses) and an *Availability* filter.
+- **Lore & Codex** (was Collectibles): lore fragments with where to find them, Somachord tones, Frame Fighter data, the Kuria and the Lost Islands of Duviri, Captura scenes — each with its details.
+- Mission keys moved to **Supplies**; Cephalon Simaris' Research Imprints are on his card on **Syndicates**.
+
+### Goals reach every page
+- Turn on a goal for Cosmetics, Decorations or Lore & Codex (off by default) and what is still missing shows on the **Islands** where it drops, counts as "you need it" in rewards, and gets an Overview tile.
+- The Mods goal *Max rank* and above now marks Endo rewards and Ayatan sculptures as needed while your mods still need Endo.
+
+### Only what matters, everything on demand
+- Every page now opens only what is still relevant to your goals; the rest stays collapsed with its count. **Show: Everything** opens it all (and still keeps story secrets hidden).
+- **Relics** can now show every relic, not only those holding something you need.
+
+### Smaller things
+- A **Wiki** link in every details window (activities, shops, Surplus items and Lore & Codex too).
+- Fixes to where some places belong (Plains of Eidolon, Albrecht's Laboratories).
+
 ## 2026.12.2.588 (2026-12-02)
 
 - **Alerts you've finished disappear** from Events and Right now and no longer count as something you need (#38).
