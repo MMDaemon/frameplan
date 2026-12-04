@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.4.666 (2026-12-04)
+
+- Incarnon: Einbaukosten nutzen die neue einheitliche Preisform, Namen wie im Spiel (#358)
+- Behoben: Seite mit Preisen des 1999-Kalenders bestand die Datenprüfung nicht
+
+Feedback willkommen (Button „Feedback“ in der App): Stimmen Namen, Händler und Preise mit dem Spiel überein? Fehlt ein Händler, oder zeigt etwas zu früh die Story?
+
 ## 2026.12.4.663 (2026-12-04)
 
 - Zutaten heißen wie im Spiel, mit Bild (z. B. „Pherliac Pods“ statt „Infested Bait Ball“) (#356)
