@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.4.663 (2026-12-04)
+
+- Zutaten heißen wie im Spiel, mit Bild (z. B. „Pherliac Pods“ statt „Infested Bait Ball“) (#356)
+- Spoiler: Texte mit einem geheimen Ort sagen weiter „Shows up later in the story“; nur Verkäuferlisten verlieren einzeln den geheimen Verkäufer (#356)
+- Namen: Nummern wie „Glyph XVIII“ bleiben, sonst keine Großbuchstaben-Wörter mehr (#356)
+- Unter der Haube: Namen und Bilder kommen aus einer Stelle (#358)
+
+Feedback willkommen (Button „Feedback“ in der App): Stimmen Namen, Händler und Preise mit dem Spiel überein? Fehlt ein Händler, oder zeigt etwas zu früh die Story?
+
 ## 2026.12.4.657 (2026-12-04)
 
 - Namen einheitlich: DEs Namen bereinigt, Augments mit Warframe ("Assimilate (Nyx)"), Blaupausen mit Menge ("(x10)"), Mote Amp Blueprint bei den Quills (#353, #355)
