@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.4.648 (2026-12-04)
+
+- Atlas: DEs Knoten als Datenschicht des Weltgraphen (#336, Phase 1)
+- Weltgraph: Kern im Schattenbetrieb, Drops aus DEs Tabellen, entfernte Knoten raus (#336, Phase 2)
+- Weltgraph: DEs offizieller Export zuerst, alle Drop-Arten, Sanctuary, Review-Reste (#336, #340)
+- Review-Reste #343 + Weltgraph: Orte für alle Drop-Texte (#336)
+- Weltgraph Pakete A–C: Händler, Gegner, Sperren, Auswertung pro Item (#336) + Navigation
+- Weltgraph D1+D2: die Quellen der Seiten kommen aus dem Graphen, geprüft (#336)
+- Weltgraph D3: Angebote und Drops aus dem Graphen, Händler-Dialog (#336, #349)
+- Weltgraph D4: Seiten lesen den Graphen, Spoiler nach DE-ID (#336, #351)
+
 ## 2026.12.3.591 (2026-12-03)
 
 ### New: a Collectibles menu
