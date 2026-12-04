@@ -2,6 +2,12 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.4.657 (2026-12-04)
+
+- Namen einheitlich: DEs Namen bereinigt, Augments mit Warframe ("Assimilate (Nyx)"), Blaupausen mit Menge ("(x10)"), Mote Amp Blueprint bei den Quills (#353, #355)
+- Spoiler-Lücken geschlossen: Dual Coda Torxica, Amp-Teile der Quills; Loid bleibt als Verkäufer sichtbar (#355)
+- Syndikats-Angebote ohne Rang stehen vorne (#355)
+
 ## 2026.12.4.648 (2026-12-04)
 
 - Atlas: DEs Knoten als Datenschicht des Weltgraphen (#336, Phase 1)
