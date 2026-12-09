@@ -2,6 +2,16 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.10.674 (2026-12-09)
+
+- Teshin's Cave: Edun, Argo & Vel, Sampotes, Syam und Azothane zeigen ihren Kauf für 50–60 Pathos Clamps – vor Simaris' weiteren Kopien (Feedback #42)
+- Händler-Dialog: Baupläne zeigen ihre Baukosten („Build: Credits · Zutaten“) (Feedback #44)
+- Händler stehen jetzt immer unter den Quellen, auch neben Drops – mit Preis, Bestand und Menge pro Kauf: z. B. Otak für Citrine, Koumei's Shrine für Amanata, Eleanor für die Coda-Waffen, Ergo Glast für die Tenet-Waffen, Cephalon Melica für Narin, Acrithis (Scuttler Husks) für Thalys
+- Zariman: Quinns Bounties als Quelle der Voidplumes
+- Kauft man ein ganzes Item (z. B. eine Tenet-Waffe), zählt sein Preis nur einmal
+
+Feedback willkommen (Button „Feedback“ in der App): Stimmen Namen, Händler und Preise mit dem Spiel überein? Fehlt ein Händler, oder zeigt etwas zu früh die Story?
+
 ## 2026.12.9.668 (2026-12-09)
 
 - Foundry: Solange ein Bauplan baut, schlägt Frameplan ihn nicht noch einmal vor – die Foundry baut dasselbe Item nie zweimal gleichzeitig (Feedback #48)
