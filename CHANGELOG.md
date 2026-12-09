@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.9.668 (2026-12-09)
+
+- Foundry: Solange ein Bauplan baut, schlägt Frameplan ihn nicht noch einmal vor – die Foundry baut dasselbe Item nie zweimal gleichzeitig (Feedback #48)
+- Mastery: Fertig gebaute Items zeigen „Ready to claim“ (Feedback #46)
+- Ressourcen: Händlerwährung für noch fehlende Items zählt als Bedarf, z. B. Pathos Clamps für Edun, Argo & Vel, Sampotes und Syam (Feedback #43)
+- Ressourcen-Kacheln auf schmalen Bildschirmen ohne abgeschnittenen Text
+
+Feedback willkommen (Button „Feedback“ in der App): Stimmen Namen, Händler und Preise mit dem Spiel überein? Fehlt ein Händler, oder zeigt etwas zu früh die Story?
+
 ## 2026.12.4.666 (2026-12-04)
 
 - Incarnon: Einbaukosten nutzen die neue einheitliche Preisform, Namen wie im Spiel (#358)
