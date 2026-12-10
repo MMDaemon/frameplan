@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.10.678 (2026-12-10)
+
+- Loid (Sanctum Anatomica, „Research Dante“): Dante, Onos und Ruvox zeigen ihren Kauf für Vessel Capillaries neben den Armatus-Drops; auch der Riven Transmuter (180 Vessel Capillaries)
+- Händler-Dialog: Pakete mit mehreren Bauplänen zeigen die Baukosten aller Baupläne, nicht nur des ersten
+- Bounty-Listen (Fibonacci, Quinn) erscheinen nicht mehr als Händler oder Kauf-Zeile
+- Zwei verschiedene Händler mit derselben Währung werden beide angezeigt
+- Nach dem Tau-Update aktualisiert: Incarnon-Texte, Mod-Hinweise (Cold Front, Gastroparesis, Infernum, Brood's Oversurge jetzt bei den Syndikaten), Preis des Soaktron Rifle Skin
+- Tau-Inhalte (Brysko, neue Waffen und Ressourcen) folgen, sobald die Item-Daten der Community sie enthalten
+
+Feedback willkommen (Button „Feedback“ in der App): Stimmen Namen, Händler und Preise mit dem Spiel überein? Fehlt ein Händler, oder zeigt etwas zu früh die Story?
+
 ## 2026.12.10.674 (2026-12-09)
 
 - Teshin's Cave: Edun, Argo & Vel, Sampotes, Syam und Azothane zeigen ihren Kauf für 50–60 Pathos Clamps – vor Simaris' weiteren Kopien (Feedback #42)
