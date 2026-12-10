@@ -2,6 +2,14 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.10.697 (2026-12-10)
+
+- Inhalte aus dem Tau-Update: Die neuen Gebiete erscheinen erst nach der passenden Hauptquest (spoilerfrei), ihre Relikte und Belohnungen sind eingeplant.
+- Die Item-Liste kommt jetzt direkt aus DEs eigenen Spieldaten, neue Items erscheinen also ohne Warten auf Dritte.
+- Händlernamen sind überall anklickbar und öffnen die Händler-Details, auch bei mehreren Händlern in einer Zeile.
+- Preise sehen überall gleich aus (Kosten, was du hast, Fortschritt), auch bei Fokus-Wegen, Inselshops und rotierenden Händlern.
+- Korrigiert: Die neuen Prime-Waffen aus dem Tau-Update gelten als nicht handelbar und nicht aus Relikten; ein Dekorationsname wird richtig geschrieben.
+
 ## 2026.12.10.678 (2026-12-10)
 
 - Loid (Sanctum Anatomica, „Research Dante“): Dante, Onos und Ruvox zeigen ihren Kauf für Vessel Capillaries neben den Armatus-Drops; auch der Riven Transmuter (180 Vessel Capillaries)
