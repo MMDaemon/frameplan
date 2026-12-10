@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.11.703 (2026-12-10)
+
+- Neu in den Details eines Items und einer Kosmetik: „Also available“ zeigt den Market-Preis in Platin, ob es etwas nur für Echtgeld gibt (TennoGen, Prime Access) und bei fehlenden Primes den Handelspreis von Set und Teilen (warframe.market). Das ist nur eine Information; Frameplan plant weiter ohne Platin.
+- Kosmetik: neue Filter „Market (Platinum)“ und „Real money only“; als Ziel lässt sich jetzt auch „Every cosmetic, paid ones too“ wählen (Standard bleibt aus).
+- Händler-Details: Loid erscheint nur noch einmal; Koumeis Hinweis „once The Steel Path is open“ steht neben dem Ort.
+- Korrigiert: Wird ein Item als Ganzes in einem Shop verkauft, zählt sein Preis im Abschnitt „The whole item“ nur einmal; Standing-Kosten nennen immer das richtige Syndikat.
+
 ## 2026.12.10.697 (2026-12-10)
 
 - Inhalte aus dem Tau-Update: Die neuen Gebiete erscheinen erst nach der passenden Hauptquest (spoilerfrei), ihre Relikte und Belohnungen sind eingeplant.
