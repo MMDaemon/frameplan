@@ -2,6 +2,11 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.11.724 (2026-12-11)
+
+- Spoiler im Modus „dimmen“ bleiben jetzt immer ausgegraut und markiert, auch wenn gesperrte Inhalte normal gezeigt oder versteckt werden. Vorher konnte die Sperr-Einstellung sie unmarkiert zeigen.
+- Das gilt auch für die Seitennavigation: Eine Seite, die die Story noch zurückhält, bleibt bei „dimmen“ ausgegraut mit „Later in the story“, statt zu verschwinden.
+
 ## 2026.12.11.722 (2026-12-11)
 
 - Gesperrtes zeigt sich überall gleich: Seiten, Abschnitte, Orte, Händler und Items sind gedimmt und nennen ihre nächsten Schritte, in der richtigen Reihenfolge. Was eine Quest selbst voraussetzt, steht zuerst.
