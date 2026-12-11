@@ -2,6 +2,16 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.11.722 (2026-12-11)
+
+- Gesperrtes zeigt sich überall gleich: Seiten, Abschnitte, Orte, Händler und Items sind gedimmt und nennen ihre nächsten Schritte, in der richtigen Reihenfolge. Was eine Quest selbst voraussetzt, steht zuerst.
+- Eine Einstellung für alles Gesperrte: dimmen, verstecken oder normal zeigen. Die frühere eigene Einstellung für Items geht darin auf.
+- Spoiler lassen sich jetzt auch dimmen, statt sie nur zu verstecken oder zu zeigen.
+- Bounties nennen, was vorher fehlt: die Quest für den Hub und den nötigen Mastery Rank.
+- Korrigiert:
+  - Einige Quests standen mit ihrem internen Namen da („DragonQuestKeyChain“ statt „The New Strange“).
+  - Lange Hinweise wie „No longer obtainable: Founders pack only“ werden auf schmalen Bildschirmen nicht mehr abgeschnitten.
+
 ## 2026.12.11.715 (2026-12-11)
 
 - Spoiler-Schutz ganz ohne Wortsuche: Frameplan prüft Orte, Händler und Hubs nur noch über die Wege im Spiel. Items bleiben immer sichtbar, auch wenn ihr Name einen Ort nennt, den du noch nicht kennst; verborgen bleiben nur Inhalte, die das Spiel selbst erst nach einer Story-Quest zeigt (Operator, Umbra, Archon, Lich).
