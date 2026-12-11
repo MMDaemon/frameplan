@@ -2,6 +2,12 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.11.715 (2026-12-11)
+
+- Spoiler-Schutz ganz ohne Wortsuche: Frameplan prüft Orte, Händler und Hubs nur noch über die Wege im Spiel. Items bleiben immer sichtbar, auch wenn ihr Name einen Ort nennt, den du noch nicht kennst; verborgen bleiben nur Inhalte, die das Spiel selbst erst nach einer Story-Quest zeigt (Operator, Umbra, Archon, Lich).
+- Gesperrte Inhalte nennen ihren nächsten Schritt („Complete the quest Tau“), ohne den verborgenen Ort zu verraten – auch bei Orten wie Höllvania (1999).
+- Korrigiert: Kahl's Garrison und der Ort von Archimedean Itzam galten zu früh als bekannt; Netracells und Hinweise bei Händlern werden richtig zugeordnet.
+
 ## 2026.12.11.711 (2026-12-11)
 
 - Spoiler-Schutz genauer: Frameplan entscheidet jetzt anhand der Wege im Spiel, was du schon sehen darfst, nicht mehr anhand einzelner Wörter. Orte, Gegner, Händler und Fissures, die das Spiel noch vor dir verbirgt, bleiben verborgen. Was das Spiel dir offen zeigt, zeigt auch Frameplan.
