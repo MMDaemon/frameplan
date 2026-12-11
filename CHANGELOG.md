@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.11.711 (2026-12-11)
+
+- Spoiler-Schutz genauer: Frameplan entscheidet jetzt anhand der Wege im Spiel, was du schon sehen darfst, nicht mehr anhand einzelner Wörter. Orte, Gegner, Händler und Fissures, die das Spiel noch vor dir verbirgt, bleiben verborgen. Was das Spiel dir offen zeigt, zeigt auch Frameplan.
+- Statt „Shows up later“ steht in den Details jetzt der nächste Schritt dorthin: „More ways later in the story — next: …“ mit der nächsten Quest oder Junction und einem Wiki-Link, ohne den Ort zu verraten.
+- Inhalte und Mechaniken, die das Spiel erst nach einer Story-Quest freigibt, bleiben bis zu dieser Quest ganz verborgen. Gewöhnliche Mods und Arcanes zeigen ihre Quelle wie bisher.
+- Korrigiert: Einige Aura-Mods und Kosmetik galten fälschlich als Spoiler. Ressourcen, die nur verborgene Items brauchen, erscheinen nicht mehr als Bedarf. Bei Kosmetik ohne Kennung und bei Händlern mit Hinweis in Klammern gibt es keine Fehler mehr.
+
 ## 2026.12.11.703 (2026-12-10)
 
 - Neu in den Details eines Items und einer Kosmetik: „Also available“ zeigt den Market-Preis in Platin, ob es etwas nur für Echtgeld gibt (TennoGen, Prime Access) und bei fehlenden Primes den Handelspreis von Set und Teilen (warframe.market). Das ist nur eine Information; Frameplan plant weiter ohne Platin.
