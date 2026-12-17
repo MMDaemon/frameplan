@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.17.749 (2026-12-17)
+
+- Test: Sperr-Modi-Ablauf stabil (#384)
+- Audit: geprüfte Fehlalarme in mechanics.json nach Hash ausgenommen (#382)
+- Reach prüft Bedingungsteile (#384), filelock 4.3.0 (#382)
+- Schritt A, Schritt 1 (Teil): Aktivitäten über ihren Graph-Knoten (#383)
+- Profilkarte: Spielername aus Warframes Log, nie ein fremder Name nach Kontowechsel (#393)
+- Schritt A: Aktivitäten, Welt-Liste und Planeten über ihren Graph-Knoten; Junction als Routen-Schritt (#383)
+- Eine Stufe „Locked“ mit Abstand, Junctions im Graphen, Kopf in jedem Detailfenster (#383)
+- Quest-Linien wie im Wiki, Quest-Details, volle Sperrkette (#395)
+
 ## 2026.12.11.724 (2026-12-11)
 
 - Spoiler im Modus „dimmen“ bleiben jetzt immer ausgegraut und markiert, auch wenn gesperrte Inhalte normal gezeigt oder versteckt werden. Vorher konnte die Sperr-Einstellung sie unmarkiert zeigen.
