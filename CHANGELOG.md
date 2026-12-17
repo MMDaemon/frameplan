@@ -2,6 +2,12 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.17.753 (2026-12-17)
+
+- Missionen: Jeder Star-Chart-Knoten öffnet ein eigenes Fenster mit allen Drop-Tabellen (Rotationen, Steel Path, Chancen). Was dein Plan sucht, ist markiert. (#400)
+- Detailfenster jetzt auch für Fokus-Schulen, Warframes mit Archon Shards und die Tektolyst-Artefakte. Gesperrtes sagt überall gleich oben, was zuerst nötig ist. (#400, #384)
+- Quests: Voraussetzungen nach dem Wiki ergänzt und korrigiert. Was dein Save nicht zeigen kann, steht offen da („step not in your save“) und wird nicht geraten. (#384)
+
 ## 2026.12.17.749 (2026-12-17)
 
 - Test: Sperr-Modi-Ablauf stabil (#384)
