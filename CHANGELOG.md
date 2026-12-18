@@ -2,6 +2,12 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.18.775 (2026-12-18)
+
+- **Bester Weg auf einen Blick:** Jede Item-Kachel in der Foundry nennt jetzt den besten Weg für das Teil, das am längsten dauert – mit Ort und geschätzter Zeit. Bei Relikten steht immer dabei, ob du sie Radiant („rad“) oder Intakt („int“) öffnen solltest.
+- **Warum dieser Weg:** Im Detailfenster ist bei jedem Teil der beste Weg markiert („Best way“) und sagt, warum er vorne steht (z. B. kürzeste geschätzte Zeit).
+- **Läden richtig eingeordnet:** Ein Laden, der ein Teil garantiert verkauft, steht jetzt an der Stelle, die seiner Zeit entspricht, statt immer am Ende – und zeigt seine Zeit statt „time unknown“.
+
 ## 2026.12.18.769 (2026-12-18)
 
 - Gesperrtes einheitlich: Ob Mastery-Rang, Quest, Junction oder Syndikatsrang, jede Sperre kommt jetzt aus einer Stelle und sagt gleich, was zuerst nötig ist und wie weit du davon weg bist. Ein Item, dessen Teile nur an noch gesperrten Orten droppen, zeigt das jetzt auch so an. (#383)
