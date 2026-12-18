@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.18.769 (2026-12-18)
+
+- Gesperrtes einheitlich: Ob Mastery-Rang, Quest, Junction oder Syndikatsrang, jede Sperre kommt jetzt aus einer Stelle und sagt gleich, was zuerst nötig ist und wie weit du davon weg bist. Ein Item, dessen Teile nur an noch gesperrten Orten droppen, zeigt das jetzt auch so an. (#383)
+- Fundorte: Steht bei einer Quelle ein Star-Chart-Knoten, öffnet ein Klick darauf das Knotenfenster mit allen Drop-Tabellen – auf jeder Seite. (#402)
+- Steel-Path-Bosse wie die Acolytes werden nach Namen erkannt und an ihren richtigen Orten geführt. (#404)
+- Bester Weg: Items-Seite und Detailfenster reihen die Wege zu einem Teil jetzt gleich – nach der kürzesten geschätzten Zeit. Ein Laden bekommt eine Zeit, wenn bekannt ist, wie schnell sich seine Währung farmen lässt; sonst steht er hinter den Wegen mit Zeit. (#358)
+
 ## 2026.12.17.753 (2026-12-17)
 
 - Missionen: Jeder Star-Chart-Knoten öffnet ein eigenes Fenster mit allen Drop-Tabellen (Rotationen, Steel Path, Chancen). Was dein Plan sucht, ist markiert. (#400)
