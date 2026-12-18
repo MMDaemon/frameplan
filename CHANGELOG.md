@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.18.783 (2026-12-18)
+
+- Ressourcen, Mods und Arcanes zeigen jetzt ihren besten Weg mit Begründung, wie schon die Items: im Detailfenster als „Best way · …“, auf der Kachel für Screenreader.
+- Überall gilt dieselbe Regel: der Weg mit der kürzesten geschätzten Zeit zuerst. Ist ein schnellerer Weg noch gesperrt, sagt der beste offene Weg das auch so.
+- Mods: Jeder Fundort hat jetzt eine geschätzte Zeit für eine Kopie. Die Fundorte sind danach sortiert, nicht mehr nur nach der Chance.
+- Ressourcen: Der empfohlene Ort ist jetzt immer der, mit dem die Liste im Detailfenster beginnt.
+
 ## 2026.12.18.775 (2026-12-18)
 
 - **Bester Weg auf einen Blick:** Jede Item-Kachel in der Foundry nennt jetzt den besten Weg für das Teil, das am längsten dauert – mit Ort und geschätzter Zeit. Bei Relikten steht immer dabei, ob du sie Radiant („rad“) oder Intakt („int“) öffnen solltest.
