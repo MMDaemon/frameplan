@@ -2,6 +2,12 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.18.787 (2026-12-18)
+
+- Inseln als Favoriten: Im Detailfenster einer Insel gibt es jetzt den Schalter „Favourite“. Favoriten stehen auf der Inselseite in einer eigenen Gruppe ganz oben und tragen einen Stern (Wunsch aus dem Feedback, danke!).
+- Mods: Der „Best way“ sagt jetzt dazu, dass die geschätzte Zeit für eine Kopie gilt.
+- Detailfenster: „Best way“ steht unter Ort und Chance, die Chance bleibt auch auf schmalen Bildschirmen neben dem Ort.
+
 ## 2026.12.18.783 (2026-12-18)
 
 - Ressourcen, Mods und Arcanes zeigen jetzt ihren besten Weg mit Begründung, wie schon die Items: im Detailfenster als „Best way · …“, auf der Kachel für Screenreader.
