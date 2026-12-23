@@ -2,6 +2,16 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.24.796 (2026-12-23)
+
+- **App-Fenster** öffnet sich jetzt wirklich, wenn die Einstellung an ist (Edge oder Chrome wurde bisher nicht gefunden, deshalb ging es immer im Browser auf).
+- **Autostart:** Die Frage „Mit Windows starten?“ kommt nur noch beim ersten Start; ändern kannst du es weiter im Tray-Menü und in den Einstellungen.
+- **Journey vollständig:** Die Dark Sectors (z. B. Coba, Malva) stehen jetzt bei ihren Planeten und zählen für die Freischaltung des Steel Path; nach der Quest Tau erscheinen auch Fornax und Perita mit ihren Missionen und ihrer Mastery.
+- **Gesperrte Missionen** sagen, was fehlt: Vesper Relay zeigt „Locked · Complete the quest Chains of Harrow“, und „Right now“ schlägt nur Missionen vor, die du schon spielen kannst.
+- **„Report a problem with this“** gibt es jetzt auch in den Planeten- und Quest-Details.
+- **Fornax:** die Fornax Alliance mit ihren Rängen und die Angebote ihrer Händler (Vyathan, Takkatamma, Garvon, Helamek) samt Ort; Alerts in Tau nennen den Ort in Worten.
+- Event-Tabellen vergangener Events zählen nicht mehr als normale Missionen.
+
 ## 2026.12.18.787 (2026-12-18)
 
 - Inseln als Favoriten: Im Detailfenster einer Insel gibt es jetzt den Schalter „Favourite“. Favoriten stehen auf der Inselseite in einer eigenen Gruppe ganz oben und tragen einen Stern (Wunsch aus dem Feedback, danke!).
