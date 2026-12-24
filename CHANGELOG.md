@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.24.806 (2026-12-24)
+
+**Jede Quelle, jeder Händler**
+- Für jedes Bauteil im Katalog steht jetzt, wo du es bekommst. Was es nicht mehr gibt (z. B. Founders-Items, vergangene Events), steht als „No longer obtainable" mit Grund und Wiki-Link. Es wird nie zum Ziel und zählt nicht gegen deine Mastery.
+- Syndikatsangebote nennen, wer sie übergibt. Bei Relay-Syndikaten ist z. B. „Steel Meridian representative (any Relay)".
+- Items, die es nur in einem Event gibt, zeigen das Event und wann es läuft.
+
+**Fischen, Bergbau und Conservation**
+- Neu in der Inselansicht: je Region eine Anleitung mit Ködern und Lures, Fangplatz, Tageszeit und Wetter, dazu, wo man Fische zerlegt und Erze und Edelsteine verarbeitet, und welche Tiere es dort gibt.
+- In den Ressourcen-Details steht der Weg kurz, mit Link zur Anleitung der Insel.
+
 ## 2026.12.24.796 (2026-12-23)
 
 - **App-Fenster** öffnet sich jetzt wirklich, wenn die Einstellung an ist (Edge oder Chrome wurde bisher nicht gefunden, deshalb ging es immer im Browser auf).
