@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.24.812 (2026-12-24)
+
+- Ressourcen: Für Ressourcen, die keine Droptabelle nennt, zeigt die Seite jetzt, wo und wie man sie bekommt (Angeln, Bergbau, Tiere, besondere Aktivitäten). Nicht mehr erhältliche Ressourcen und offene Datenlücken sind als solche gekennzeichnet.
+- Wechselnde Shop-Angebote: Bei Händlern mit festem Wechsel zeigt die Seite, ob ein Gegenstand gerade im Angebot ist, wie lange noch oder wann er wiederkommt. „Jetzt kaufen“ erscheint nur, wenn er gerade angeboten wird.
+- Bei Käufen steht dabei, woher die nötige Währung kommt.
+- Quellen, die es nur während eines Events gibt, nennen, wann das Event läuft.
+- Inselansicht: Anleitung zum Sammeln auf Duviri, Hinweise zu den Tieren in den offenen Welten.
+- Viele kleinere Korrekturen.
+
 ## 2026.12.24.806 (2026-12-24)
 
 **Jede Quelle, jeder Händler**
