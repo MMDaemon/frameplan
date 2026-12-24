@@ -2,6 +2,14 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.24.815 (2026-12-24)
+
+- Angebote mit Wechsel (Eleanors Waffengruppen, der Archon Shard der Woche bei Bird 3): Die Restzeit steht jetzt als eigene Zeile mit Uhr-Symbol und gilt nur für den Laden, der in der Zeile genannt ist.
+- War die Seite länger offen als ein Angebot gilt, sagt sie jetzt, dass das Angebot gewechselt hat.
+- „Only during an event“ steht jetzt bei Items und Ressourcen mit einer Uhr statt einem Schloss, nicht mehr erhältliche Ressourcen haben ein eigenes Symbol.
+- Ressourcen, die es nicht mehr gibt oder deren Fundort noch offen ist, verlinken jetzt auf die passende Wiki-Seite.
+- Gibt es neben einem Event nur einen einzigen Weg zu einem Teil, steht dort jetzt „the only way“.
+
 ## 2026.12.24.812 (2026-12-24)
 
 - Ressourcen: Für Ressourcen, die keine Droptabelle nennt, zeigt die Seite jetzt, wo und wie man sie bekommt (Angeln, Bergbau, Tiere, besondere Aktivitäten). Nicht mehr erhältliche Ressourcen und offene Datenlücken sind als solche gekennzeichnet.
