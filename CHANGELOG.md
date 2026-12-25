@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.25.842 (2026-12-25)
+
+- Kleine Kacheln für alles, was erledigt oder nicht mehr zu bekommen ist: So fällt auf, was noch zu tun ist. Ein Klick öffnet dieselben Details wie bisher.
+- „Something you need“ und „Worth taking“ sind jetzt getrennt: Wovon du genug hast (zum Beispiel Orokin Catalysts), das musst du nicht mehr jagen, sondern nimmst es mit, wenn es das gerade gibt. Alerts und Events erinnern auf der Übersicht daran.
+- Supplies: Vorhandene Baupläne zählen für dein Ziel mit. Die Kachel sagt, wie viele noch fehlen oder ob du nur noch bauen musst. Ist kein Forma-Bauplan mehr da, erinnert dich die Übersicht.
+- Auf dem Handy liegt das Menü jetzt hinter einem Knopf.
+
 ## 2026.12.25.829 (2026-12-25)
 
 - Neue Insel „Assassins“: Wer dich jagt (Stalker, Grustrag Three, Zanuka Hunter, Wolf of Saturn Six), steht mit Beute, Schritten und möglichem Nachteil an einem Ort.
