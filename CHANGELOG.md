@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.25.827 (2026-12-25)
+
+- Conclave-Mods (PvP) zählen nicht mehr als Ziel: nicht im Endo-Bedarf, nicht bei Syndikaten, Inseln, Baro oder in der Übersicht. Die Mods-Seite zeigt sie weiter in einem eigenen Abschnitt. Wer sie sammeln will, schaltet in den Einstellungen unter „Mods“ den Punkt „Count Conclave (PvP) mods“ ein.
+- Die Syndikate-Seite zeigt jetzt alles, was du dort laut Plan noch brauchst: auch fehlende Mods, Vorräte unter deinem Zielbestand und knappe Ressourcen, nicht nur Arkana und Bauteile.
+- Viele Gegenstände, die nur besondere Gegner oder Behälter fallen lassen, sagen jetzt, wo und wie man diesen begegnet, Schritt für Schritt. Gegner, die man erst auslösen muss, werden nicht mehr als Insel mit Farmzeit empfohlen.
+- Was ein Gegner nach einer Quest nicht mehr fallen lässt, steht jetzt unter „No longer obtainable“.
+- Die Details von Gegenständen und Arkana sagen, warum ein Weg noch nicht offen ist, und auch, wenn deine Einstellungen jeden bekannten Weg ausblenden.
+- Gut zu wissen: „+N diese Woche“ bei den Mods kann in der ersten Woche nach dem Update falsch sein, weil Conclave-Mods jetzt anders gezählt werden.
+
 ## 2026.12.25.820 (2026-12-25)
 
 - Promo-Codes: Unter „Activities > Events“ stehen jetzt die Codes, die laut Wiki noch gelten, mit dem, was sie geben und wie lange sie laufen, soweit bekannt. Code kopieren oder die Promo-Seite von DE öffnen; Eingelöstes lässt sich abhaken. Was dein Spielstand schon beweist, ist automatisch abgehakt.
