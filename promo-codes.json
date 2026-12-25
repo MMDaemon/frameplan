@@ -1,6 +1,6 @@
 {
  "format": 1,
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "codes": [
   {
    "code": "1999-QUINCY",
@@ -2464,7 +2464,7 @@
    "rewards": [
     {
      "name": "Brothers In Arms Prime Display",
-     "id": null,
+     "id": "/Lotus/Types/Items/ShipDecos/CommunityKullervoPrimeStyanaxPrimeDisplay",
      "count": 1
     },
     {

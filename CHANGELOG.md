@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.25.871 (2026-12-25)
+
+- Mehr zu sammeln, mit Fundort, soweit bekannt: Captura-Szenen, Somachord-Lieder und Simulacrum-Räume (Lore & Codex), Orbiter-Segmente, Landing Craft und 116 weitere Dekorationen (Decorations).
+- Resources zeigt jetzt auch Fische, Focus-Linsen, Ayatan-Sterne, Syndikatsmedaillen und Event-Gegenstände, Supplies auch Begleiter-Ausrüstung, Extraktoren und Booster.
+- 37 fehlende Mods ergänzt, darunter die aus Fornax, dazu Sporelacer, Vermisplicer und das Mote Prism für die Mastery.
+- Was noch eine Voraussetzung hat (ein Rang, eine Quest, ein KIM-Rang), steht als „Locked“ da und sagt, wie weit du davon entfernt bist.
+- „No longer obtainable“ lässt sich auf allen Seiten einheitlich ein- und ausblenden.
+- Surplus: Jede Kachel öffnet Details, und Ayatan-Skulpturen zeigen ihren Endo-Wert. Die zwei Haken für Prime-Sets sind jetzt eine Auswahl; „Every one“ behält auch ein unvollständiges Set je Prime.
+- Belohnungen verlinken jetzt auch Relikte und Items, die du schon hast.
+- Behoben: veraltete Werte der Focus-Linsen, und der Bestand der Extraktoren stand auf 0.
+
 ## 2026.12.25.842 (2026-12-25)
 
 - Kleine Kacheln für alles, was erledigt oder nicht mehr zu bekommen ist: So fällt auf, was noch zu tun ist. Ein Klick öffnet dieselben Details wie bisher.
