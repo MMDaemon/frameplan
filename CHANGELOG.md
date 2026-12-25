@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.25.829 (2026-12-25)
+
+- Neue Insel „Assassins“: Wer dich jagt (Stalker, Grustrag Three, Zanuka Hunter, Wolf of Saturn Six), steht mit Beute, Schritten und möglichem Nachteil an einem Ort.
+- Neue Insel „Rare Finds“: seltene und verstärkte Behälter je Missionsart mit ihrer Chance und versteckte Ayatan-Skulpturen, samt den Mods und dem Landing Craft, die sie sichtbar machen.
+- Der Juggernaut steht jetzt bei den Infested-Missionen.
+- Spoiler wie im Spiel: Einige Orte und Gegner, die das Spiel erst nach einer Quest zeigt, bleiben jetzt auch hier bis dahin verborgen. Auch Zahlen und Listen verraten sie nicht mehr. Wer alles sehen will, stellt das wie bisher in den Einstellungen unter „Story spoilers“ um.
+
 ## 2026.12.25.827 (2026-12-25)
 
 - Conclave-Mods (PvP) zählen nicht mehr als Ziel: nicht im Endo-Bedarf, nicht bei Syndikaten, Inseln, Baro oder in der Übersicht. Die Mods-Seite zeigt sie weiter in einem eigenen Abschnitt. Wer sie sammeln will, schaltet in den Einstellungen unter „Mods“ den Punkt „Count Conclave (PvP) mods“ ein.
