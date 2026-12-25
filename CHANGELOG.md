@@ -2,6 +2,18 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.25.820 (2026-12-25)
+
+- Promo-Codes: Unter „Activities > Events“ stehen jetzt die Codes, die laut Wiki noch gelten, mit dem, was sie geben und wie lange sie laufen, soweit bekannt. Code kopieren oder die Promo-Seite von DE öffnen; Eingelöstes lässt sich abhaken. Was dein Spielstand schon beweist, ist automatisch abgehakt.
+- Glyphen und andere Kosmetik mit einem gültigen Code zählen jetzt als kostenlos erhältlich. Die Details zeigen den Code.
+- Die Code-Liste aktualisiert sich einmal am Tag. Daten über dich werden dabei nicht verschickt.
+- Behoben: Wenn viel auf einmal lud, konnte die Seite leer oder ohne Gestaltung erscheinen.
+- Läden zeigen ihre Waren jetzt in der Reihenfolge, in der sich der Kauf lohnt: zuerst deine Favoriten, dann was gerade im Angebot ist, dann das Günstigste. „Buy now“ sortiert genauso.
+- Favoriten lassen sich direkt in der Warenliste eines Ladens mit dem Stern setzen.
+- „affordable“ rechnet der Reihe nach: Es steht nur an dem, was nach den Käufen davor noch bezahlbar ist und gerade angeboten wird.
+- „Buy now“ zeigt bei wechselnden Angeboten, wie lange das Teil noch zu haben ist.
+- Die Symbole bedeuten jetzt auf jeder Seite dasselbe: Kalender = nur zeitweise zu haben (Event, Angebot, Vaulted), durchgestrichener Kreis = nicht (kostenlos) erhältlich, Schloss = erst etwas anderes nötig, Schild = behalten.
+
 ## 2026.12.24.815 (2026-12-24)
 
 - Angebote mit Wechsel (Eleanors Waffengruppen, der Archon Shard der Woche bei Bird 3): Die Restzeit steht jetzt als eigene Zeile mit Uhr-Symbol und gilt nur für den Laden, der in der Zeile genannt ist.

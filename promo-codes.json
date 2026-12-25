@@ -1,0 +1,5641 @@
+{
+ "format": 1,
+ "checked": "2026-12-24",
+ "codes": [
+  {
+   "code": "1999-QUINCY",
+   "status": "over",
+   "context": null,
+   "from": "2024-12-18",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Party CD Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImagePartyCDGlyph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "1999-VOICEPLAY",
+   "status": "over",
+   "context": null,
+   "from": "2024-12-18",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Big Bytes Pizza Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageBigBytesPizzaGlyph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "4MORI4N",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "4MORI4NGlyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImage4MORI4N",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "6ixGatsu",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "6ix Gatsu Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSixixgatsu",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AdmiralBahroo",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Admiral Bahroo Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAdmiralBahroo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AeonKnight86",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Aeon Knight Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAeonKnight",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AGayGuyPlays",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "AGGPGlyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorAGGP",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Akari",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Akari_ayataka",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAkariayataka",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AlainLove",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Alain Love Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlainLove",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AlexanderDario",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Alexander Dario Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlexanderDario",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Amprov",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Goku707",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGoku",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AnaviIvy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Anavi Ivy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnaviIvy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ANDROID-QV4RX",
+   "status": "over",
+   "context": null,
+   "from": "2026-03-19",
+   "until": "2026-05-04T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3 Day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    },
+    {
+     "name": "Zylok",
+     "id": "/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol",
+     "count": 1
+    },
+    {
+     "name": "Wolf Howl",
+     "id": "/Lotus/Types/Items/Emotes/WolfRageEmote",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AngryUnicorn",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Angry Unicorn Glyph W27",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAngryUnicorn",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AnJetCat",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "An Jet Cat Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnJetCat",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AnnoyingKillah",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Annoying Killah Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnnoyingKillah",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ArgonSix",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Argon Six Glyph W13",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageArgonSix",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AshisogiTenno",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ashisogi Tenno Glyph W21",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAshisogiTenno",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AsuraTenshi",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Asura Tenshi Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTenshi",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Aungelecette-dlp",
+   "status": "over",
+   "context": "The Deadlock Protocol promo",
+   "from": "2020-06-12",
+   "until": "2020-06-23T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Founding Father Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageDeadlockProtocolB",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "AuntieTan",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "From The70s Glyph New",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFromThe70s",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Avelna",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Avelna Glyph W24",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAvelna",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Aznitrous",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Aznitrous Glyph W27",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAznitrous",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BigJimID",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Big Jim IDGlyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBigJimID",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BlackOni",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Black Oni Glyph W13",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlackOni",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BlazingCobalt",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Blazing Cobalt Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlazingCobalt",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BlueberryCat",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Blueberry Cat Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlueberryCat",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BrazilCommunityDiscord",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "BRDiscord Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Bricky",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Bricky Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBricky",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Brighan",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Brighan Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrighan",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BrotherDaz",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Old Dirty Daz Glyph W13",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOldDirtyDaz",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Brozime",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Brozime Glyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrozime",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BruteBrown",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "BLUTE",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBLUTE",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BUFF00N",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Buff00n Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBuff00n",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Bugbreach",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Bugbreach",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBugbreach",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "BurnBxx",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Burn Bxx Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBurnBxx",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Bwana",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Bwana Glyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBwana",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CalamityDeath",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Calamity Death Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCalamityDeath",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CaleyEmerald",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Caley Emerald Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCaleyEmerald",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CanOfCraig",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Can Of Craig Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCanOfCraig",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Carchara",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Carchara Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCarchara",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CARRYTHEFIRE",
+   "status": "active",
+   "context": "Conquera 2026",
+   "from": "2026-10-01",
+   "until": null,
+   "ends": "never",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Carry The Fire with Sprite! Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCarryTheFire",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Casardis",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Casardis Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCasardis",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CephalonSquared",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Cephalon Squared Glyph W26",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCephalonSquared",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ChacyTay",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Chacy Tay Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChacytay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Char",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Char Glyph W18",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChar",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Chelestra",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Chelestra Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChelestra",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Codoma",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Codoma Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCodoma",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CohhCarnage",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Cohh Carnage Glyph W15",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCohhCarnage",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ColdScar",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Coldscar Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdScar",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ColdTiger",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Cold Tiger Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdTiger",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ConclaveDiscord",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Conclave Discord Glyph W26",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageConclaveDiscord",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ConfusedWarframe",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Confused Warframe Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageConfusedWarframe",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Conquer",
+   "status": "over",
+   "context": "Quest to Conquer Cancer 2020",
+   "from": "2020-11-02",
+   "until": "2021-01-12T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Conquera Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera",
+     "count": 1
+    },
+    {
+     "name": "Sigil",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CONQUERA2022",
+   "status": "unknown",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Conquera Glyph V",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera2022A",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CONQUERA2024",
+   "status": "over",
+   "context": "An annual event held for Breast Cancer Awareness",
+   "from": "2024-10-01",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "2 new Glyphs",
+     "id": null,
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph VI",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageConqueraGlyphVI",
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph VII",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageConqueraGlyphVII",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "CopyKavat",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Copy Kavat Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCopyKavat",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Cott-Brozime",
+   "status": "over",
+   "context": "Call of the Tempestarii promo",
+   "from": "2021-04-13",
+   "until": "2021-05-13T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Call of the Tempestarii Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Cpt_Kim",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Cpt_Kim Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCptKim",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Crowdi",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Crowdi Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCrowdi",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Cyanfacade",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Cyanfacade Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCyanfacade",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "D4NK3R",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "ElDanker",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DAIDAIKIRI",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Daidikiri Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDaiDaiKiri",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DanieltheDemon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Danielthe Demon Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDanieltheDemon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Danily",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Danily Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDanily",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DasterCreations",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Daster Creations Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDasterCreations",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DatLoon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dat Loon Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDatLoon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DayJoBo",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Day Jo Bo Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayJoBo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DebbySheen",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Debby Sheen Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDebbysheen",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DeejayKnight",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Deejay Knight Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeejayKnight",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DeepBlueBeard",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Deep Blue Beard Glyph W15",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeepBlueBeard",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Destrohido",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Destrohido Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDestrohido",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DeuceTheGamer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Deuce The Gamer Glyph W16",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeuceTheGamer",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DillyFrame",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dilly Frame Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDillyFrame",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DimitriV2",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dimitri V2Glyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDimitriVTwo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Discord100k",
+   "status": "over",
+   "context": "100,000 members in official community Discord server",
+   "from": "2021-11-25",
+   "until": "2021-11-30T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "DISCORD200K",
+   "status": "over",
+   "context": "200,000 members in official community Discord server",
+   "from": "2024-08-03",
+   "until": "2024-08-16T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "Disfusional",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Disfusional Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDisfusional",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DjTechLive",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "DJTechlive Glyph W8",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDJTechlive",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DKDiamantes",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "DKDiamantes Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDKDiamantes",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DNexus",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "DNexus Glyph W19",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDNexus",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "DUVIRI-FURZE",
+   "status": "over",
+   "context": "Pre-Duviri Release",
+   "from": "2023-04-26",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "\"Tenno\" color palette",
+     "id": "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerDefaultsItemA",
+     "count": 1
+    },
+    {
+     "name": "Battering Maneuver mod",
+     "id": "/Lotus/Upgrades/Mods/Warframe/ImpactParkourTwoMod",
+     "count": 1
+    },
+    {
+     "name": "Cunning Drift mod",
+     "id": "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModCunning",
+     "count": 1
+    },
+    {
+     "name": "Hikou",
+     "id": "/Lotus/Weapons/Tenno/ThrowingWeapons/TennoStars",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Dyana",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dyana Csmythe Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDyanaCsmythe",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Dynoes",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dynoes Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDynoes",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Earson",
+   "status": "over",
+   "context": "Solaris United ARG Reward",
+   "from": "2018-11-08",
+   "until": "2018-11-13T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "EdRick",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ed Rick Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEdrick",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Eduiy16",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Eduiy16Glyph New",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEduiy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "EGirlTenno",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "EGirl Tenno",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEGirlTenno",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ElGrineerExiliado",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "El Grineer Exiliado Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElGrineerExiliado",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "EliceGameplay",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Elice Gameplay Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEliceGameplay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Elnoraeleo",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Elnora Eleo Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElNoraEleo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Emovj",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Emovj Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmovj",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "EmpyreanCap",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Empyrean Cap Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmpyreanCap",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Endotti_",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Endotti Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEndotti",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Eterion",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Eterion Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEterion",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ExtraCredits",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Extra Credits Glyph W21",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageExtraCredits",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FacelessBeanie",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Faceless Beanie Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFacelessBeanie",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FalseProfit",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "FashionFrameIsEndGame",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Fashion Frame Is Endgame Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFashionFrameIsEndgame",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FatedsChronicles",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Fated2Perish Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFated2Perish",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FeelLikeAPlayer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Feel Like APlayer Glyph W25",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFeelLikeAPlayer",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FerreusDemon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ferreus Demon Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFerreusDemon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Finlaena",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Finlaena Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFinlaena",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FloofyDwagon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Floofy Dwagon Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFloofyDwagon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FN6B-8RML-MLH6-GM2N",
+   "status": "over",
+   "context": "Plains of Eidolon post-release",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Vectis",
+     "id": "/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle",
+     "count": 1
+    },
+    {
+     "name": "Vectis Tekelu Skin",
+     "id": "/Lotus/Upgrades/Skins/Ornate/OrnateVectis",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FR4G-TP",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "FR4G-TP Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFR4GTP",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FreddyCaps",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Freddy Caps Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFreddyCaps",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "FreeSword",
+   "status": "over",
+   "context": "End of GHOULS: Part One comic",
+   "from": null,
+   "until": "2019-01-02T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Heat Sword",
+     "id": "/Lotus/Weapons/Tenno/Melee/Swords/HeatSword/HeatLongSword",
+     "count": 1
+    },
+    {
+     "name": "5,000 Credits",
+     "id": "currency:Credits",
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "code": "FrostyNovaPrime",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Frosty Nova Prime Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrostyNovaPrime",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Frozenballz",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Frozenbawz Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrozenbawz",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Gara",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Gara Glyph W3",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGara",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "GermanCommunityDiscord",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "German Discord Glyph W26",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGermanCommunityDiscord",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Gingy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Gingy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGingy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "GlamShatterskull",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Glam Shatterskull Glyph W15",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGlamShatterskull",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Golden",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Golden Parvos Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageDeadlockProtocolA",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "GrindHardSquad",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Grind Hard Squad Glyph W15",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGrindHardSquad",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "GuardianCon2018",
+   "status": "over",
+   "context": "GuardianCon 2018",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "H3dsh0t",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "H3dsh0t Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorH3dsh0t",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "hacksmith-bot",
+   "status": "over",
+   "context": "TennoCon/2023",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Helios",
+     "id": "/Lotus/Types/Sentinels/SentinelPowersuits/MeleePetPowerSuit",
+     "count": 1
+    },
+    {
+     "name": "Domestik Drone",
+     "id": "/Lotus/Types/Items/ShipDecos/LisetPropCleaningDrone",
+     "count": 1
+    },
+    {
+     "name": "3 Day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "HappinessDark",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Happiness Dark Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHappinessDark",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Hjemdg",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Hjemdg Glyph Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHjemdgGlyph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "HOD-Triburos",
+   "status": "over",
+   "context": "Heart of Deimos promo",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "Homiinvocado",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Homi Invocado Glyph W8",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHomiInvocado",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "HotsHomStories",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Hots Hom Stories Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHotsHomStories",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Hydroxate",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Hydroxate Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHydroxate",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "iFlynn",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Iflynn Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorIflynn",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "IISlip",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "IISlip Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Ikedo",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ikedo Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIkedo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Im7heClown",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Im7he Clown Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "InfernoTheFireLord",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Inferno The Fire Lord Glyph1",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfernoTheFirelord",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Infodiversao",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Infodiversao Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfodiversao",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Ironmouse",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ironmouse Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIronmouse",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ItsJustToe",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Its Just Toe Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageToxickToe",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Iwoply",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Iwoply Glyph W16",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIwoply",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "JamieVoiceOver",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Jamie Voice Over Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJamieVoiceOver",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "JessiThrower",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Jessi Thrower Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJessiThrower",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "JoeyZero",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Joey Zero Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoeyZero",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Joriale",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Joriale Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoriale",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "JustHailey",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Just Hailey Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJustHailey",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "JustRLC",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "RLCGaming",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRLCGaming",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "K1llerBarbie",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "K1ller Barbie Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKillerBarbie",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Kakitaros",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kakitaros",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKakitaros",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "KavatsSchroedinger",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kavats Schroedinger Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "KenshinWF",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kenshin WFGlyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKenshinWF",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "KingGothalion",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "King Gothalion Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKingGothalion",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Kirarahime",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kirarahime Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKirarahime",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Kiwad",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kiwad Glyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKiwad",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "KOUMEI-FHF8U",
+   "status": "over",
+   "context": "Part of Koumei and the Five Fates",
+   "from": "2024-10-01",
+   "until": "2024-11-29T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    },
+    {
+     "name": "Galatine",
+     "id": "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword",
+     "count": 1
+    },
+    {
+     "name": "Tempo Royale",
+     "id": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/AxeCmbThreeMeleeTree",
+     "count": 1
+    },
+    {
+     "name": "Uru Sugatra",
+     "id": "/Lotus/Upgrades/Skins/MeleeDangles/RazorMeleeDangle",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Kr1ptonPlayer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kry1pton Player Glyph New",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKr1ptonPlayer",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Kretduy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Kretduy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKretduy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "KULLERVO-PRIME",
+   "status": "active",
+   "context": "Kullervo Prime Release",
+   "from": "2026-12-09",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Brothers In Arms Prime Display",
+     "id": null,
+     "count": 1
+    },
+    {
+     "name": "Kullervo's Hold Scene",
+     "id": "/Lotus/Types/Items/MiscItems/PhotoboothTileDuviriIsleSignatureDungeon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "L1feWater",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "L1fewater Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLifewater",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LaborOfLove",
+   "status": "over",
+   "context": "Steam Awards 2017",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "LadyNovita",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lady Novita Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyNovita",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LadyTheLaddy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lady The Laddy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyTheLaddy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LeoDoodling",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Leo Doodling Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeoDoodling",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Leyzar-dlp",
+   "status": "over",
+   "context": "The Deadlock Protocol promo",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "LeyzarGamingViews",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Leyzar View Gaming Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeyzarViewGaming",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LightMicke",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Light_micke",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLightmicke",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LilLexi",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lil Lexi Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLilLexi",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LucianPlaysAllDay",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lucian Plays All Day Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLucianPlaysAllDay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LuckyGoblin",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lucky Goblin",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLuckyGoblin",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "LynxAria",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lynxaria Glyph W12",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLynxaria",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Macho",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Lok King Macho Glyph W11",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLokKingMacho",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Mactics",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mactics",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMactics",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MadFury",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Dobra TVGlyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHypercaptai",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Makarimorph",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Makarimorph Glyph W6",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMakarimorph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MaoMix",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mao Mix Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMaomix",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MarcoMeatball",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Marco Meatball Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMarcoMeatball",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MCGamerCZ",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "MCGamer CZGlyph W8",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCGamerCZ",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MCMonkeys",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "MCMonkeys Glyph W11",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCMonkeys",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MeCore",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Me Core Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMeCore",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MedusaCaptures",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Medusa Captures Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMedusaCaptures",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MHBlacky",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "MHBlacky Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMHBlacky",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MichelPostma",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Michel Postma Glyph W4",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheNextLevel",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MikeTheBard",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mike The Bard Glyph W8",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTVSBOH",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Mischka",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mischka Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMischka",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MissFwuffy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Miss Fwuffy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMissFwuffy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MisterGamer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tenno Forever Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoForever",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MISTLETOE2025",
+   "status": "active",
+   "context": null,
+   "from": "2025-12-25",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Marie Leroux Mistletoe Community Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageMarieLerouxMistletoeGlyph",
+     "count": 1
+    },
+    {
+     "name": "Lyon Allard Mistletoe Community Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLyonAllardMistletoeGlyph",
+     "count": 1
+    },
+    {
+     "name": "Roathe Mistletoe Community Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageRoatheMistletoeGlyph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MjikThize",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mjik Thize Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMjikThize",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Mogamu",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mogamu Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorMogamu",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MOVEMBER2024",
+   "status": "unknown",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Movember Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageMovember",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MOVEMBER2025",
+   "status": "unknown",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Movember Baruuk Community Glyph - Dark",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMovemberBaruukBW",
+     "count": 1
+    },
+    {
+     "name": "Movember Baruuk Community Glyph - Bright",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMovemberBaruukBright",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MOVEMBER2026",
+   "status": "over",
+   "context": "Movember 2026",
+   "from": "2026-11-02",
+   "until": "2026-12-02T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Movember Sirius And Orion Community Display",
+     "id": "/Lotus/Types/Items/ShipDecos/Movember2026SiriusOrionDisplay",
+     "count": 1
+    },
+    {
+     "name": "Movember Shopkeep Moustache Display Frame",
+     "id": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Movember2026ShopkeepMustacheFrame",
+     "count": 1
+    },
+    {
+     "name": "Movember Tusker Moustache Display Frame",
+     "id": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Movember2026TuskerMustacheFrame",
+     "count": 1
+    },
+    {
+     "name": "Movember Master Moustache Display Frame",
+     "id": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Movember2026MasterMustacheFrame",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MrRoadBlock",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mr Road Block Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrRoadBlock",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MrSteelWar",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mr Steel War Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrSteelWar",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MrWarframeGuy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mr Warframe Guy Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrWarframeGuy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "MuSingTian",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Mu Sing Tian Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMuSingTian",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "N00blShowtek",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "N00bl Showtek Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorN00blShowtek",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "NineYear22",
+   "status": "over",
+   "context": "WARFRAME's 9 Year Anniversary",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Year 9 Anniversary Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Nomnom",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Nononom12",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNononom",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "NoSympathyy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "No Sympathyy Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNoSympathyy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Np161",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Np161Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagenponesixtyone",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OddieOwl",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Oddie Owl Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOddieowl",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OldFriend",
+   "status": "over",
+   "context": "The Sacrifice promo",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Orokin Tea Set",
+     "id": "/Lotus/Types/Items/ShipDecos/TeaSet",
+     "count": 1
+    },
+    {
+     "name": "3-day Affinity booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "OLDPEACE-QQKXJ",
+   "status": "over",
+   "context": "The Old Peace promo",
+   "from": "2025-12-07",
+   "until": "2026-02-05T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Nikana",
+     "id": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana",
+     "count": 1
+    },
+    {
+     "name": "Nikana Dax Skin",
+     "id": "/Lotus/Upgrades/Skins/Katana/UmbraDaxNikana",
+     "count": 1
+    },
+    {
+     "name": "Dax Portait",
+     "id": "/Lotus/Types/Items/ShipDecos/UmbraDaxPortrait",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OLDPEACE-UAH6A",
+   "status": "over",
+   "context": "The Old Peace promo",
+   "from": "2025-12-07",
+   "until": "2026-02-05T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Nikana",
+     "id": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana",
+     "count": 1
+    },
+    {
+     "name": "Nikana Dax Skin",
+     "id": "/Lotus/Upgrades/Skins/Katana/UmbraDaxNikana",
+     "count": 1
+    },
+    {
+     "name": "Dax Portait",
+     "id": "/Lotus/Types/Items/ShipDecos/UmbraDaxPortrait",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OOSIJ",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "OOSIJGlyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOOSIJ",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OriginalWickedfun",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Original Wickedfun Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorOriginalWickedfun",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "OrpheusDeluxe",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Orpheus Deluxe Glyph W27",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOrpheusDeluxe",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Ozku",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ozku Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOzku",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PammyJammy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pammy Jammy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePammyJammy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pandaahh",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pandaahh Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PapaTLion",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Papa TLion Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePapaTLion",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Parvos",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Golden Hand",
+     "id": "/Lotus/Types/Items/ShipDecos/CorpusShip/LisetPropHandShrine",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PCGamingShow2016",
+   "status": "over",
+   "context": "PC Gaming Show 2016",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Dark Split-Sword Dulus Skin",
+     "id": "/Lotus/Upgrades/Skins/Promo/PCGamer/PCGamerDarkSwordDaggerHybridSkin",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PherpLancer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pherp Lancer",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePherpLancer",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PlagueDirector",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Plague Director Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlagueDirector",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PlexiCosplay",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Plexi Cosplay Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlexiCosplay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PokketNinja",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pokket Ninja Glyph W12",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePokketNinja",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PostiTV",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Posti TVGlyph W19",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePostiTV",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "POTOOSAYSHI",
+   "status": "active",
+   "context": null,
+   "from": "2026-12-09",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Legendary Elof Glyph II",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pride2022",
+   "status": "over",
+   "context": "Pride Month 2022",
+   "from": "2022-12-31",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Pride 2022 Display & Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pride2023",
+   "status": "over",
+   "context": "Pride Month 2023",
+   "from": "2025-12-07",
+   "until": "2026-02-05T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Pride 2023 Display & Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pride2025",
+   "status": "over",
+   "context": "Pride Month 2025",
+   "from": "2025-06-01",
+   "until": "2026-07-01T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Pride Glyph IV",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImagePride2025Glyph",
+     "count": 1
+    },
+    {
+     "name": "Pride Oro",
+     "id": "/Lotus/Types/Items/ShipDecos/HeartOroRainbowDeco",
+     "count": 1
+    },
+    {
+     "name": "Pride Qorvex Fusion Display",
+     "id": "/Lotus/Types/Items/ShipDecos/Pride2in1Display",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pride2026",
+   "status": "active",
+   "context": "Pride Year 2026",
+   "from": "2026-07-01",
+   "until": "2027-06-01T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Pride Lotus Symbol Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImagePrideLotusSymbolGlyph",
+     "count": 1
+    },
+    {
+     "name": "Pride Frame Display",
+     "id": "/Lotus/Types/Items/ShipDecos/Props/Seasonal/Pride2026SquarePictureFrame",
+     "count": 1
+    },
+    {
+     "name": "Pride Qorvex Fusion Display",
+     "id": "/Lotus/Types/Items/ShipDecos/Pride2in1Display",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PrimedAverage",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Primed Average Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePrimedAverage",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ProfessorBroman",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Professor Broman Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageProfessorBroman",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Purkinje",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Purkinje Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurkinje",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PurpleFlurp",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Purple Flurp Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurpleFlurp",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Pyrah",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pyrah Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrah",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "PyrrhicSerenity",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Pyrrhicserenity Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrrhicSerenity",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QTCC",
+   "status": "over",
+   "context": "Quest to Conquer Cancer 2021",
+   "from": "2021-10-01",
+   "until": "2022-08-10T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Conquera Glyph I",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera2021C",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QTCC10kBundle",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Display Glyph",
+     "id": null,
+     "count": 1
+    },
+    {
+     "name": "Bird 3 floof",
+     "id": "/Lotus/Types/Items/ShipDecos/Plushies/BirdPlush",
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph 7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera",
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph VIII",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageConqueraGlyphVIII",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QTCC2",
+   "status": "over",
+   "context": "Quest to Conquer Cancer 2021",
+   "from": "2021-10-01",
+   "until": "2022-08-10T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Conquera Glyph II",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera2021D",
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph III",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/ImageConquera2021A",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QTCC5kReward",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Display Glyph",
+     "id": null,
+     "count": 1
+    },
+    {
+     "name": "Conquera Glyph IX",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageConqueraGlyphIX",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QueenMisrule",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Queen Misrule Glyph W25",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageQueenMisrule",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "QuiteShallow",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Quite Shallow Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorQuiteShallow",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "r/warframe",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Reddit Glyph W11",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageReddit",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RagingTerror",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Raging Terror Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRagingTerror",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Rahetalius",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rahetalius Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahetalius",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Rahny",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rahny Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahny",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RainbowWaffles",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rainbow Waffles Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRainbowWaffles",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RelentlessZen",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Relentless Zen Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRelentlessZen",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RememberUs",
+   "status": "over",
+   "context": "Zariman ARG Reward",
+   "from": "2022-05-12",
+   "until": "2022-06-13T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Zariman Comradery Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageZarimanLogo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ReyGanso",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rey Ganso Glyph W18",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageReyGanso",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Riesling",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Riesling Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRiesling",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Rippz0r",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rippz0r Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRippz0r",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Ritens",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Ritens Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRitens",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RoboMythos",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Robo Mythos",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoboMythos",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RoyalPrat",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Royal Prat Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoyalPrat",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "RustyFin",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Rusty Fin Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRustyFin",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Sapmatic",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sapmatic Glyph W16",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSapmatic",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SarahTsang",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sarah Tsang Glyph W21",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSarahTsang",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Scallion",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Scallion Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScallion",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ScarletMoon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Scarlet Moon Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScarletMoon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Searyn",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Searyn Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSearyn",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SerdarSari",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "BBSChain Warden Glyph W6",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBBSChainWarden",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Sharlazard",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sharlazard Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSharlazard",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Shenpai",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Shenpai Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenpai",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ShenZhao",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Shenzhao Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenzhao",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Sherpa",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sherpa Rage Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSherpaRage",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ShiroKosha",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Shiro Kosha",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShiroKosha",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Shul",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Shul Gaming Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShulGaming",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Shy_AnaBanana",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Shy Ana Banana Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShyAnaBanana",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SiejoUmbra",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Siejo Umbra Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSiejoUmbra",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SilentMashiko",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Silent Mashiko Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilentMashiko",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SillFix",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sillfix Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSillfix",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Silvervale",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Silvervale Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilvervale",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SimarisCredits",
+   "status": "over",
+   "context": "TennoCon 2019",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-Day Credit Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/CreditBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "SimarisDisplay",
+   "status": "over",
+   "context": "TennoCon 2019",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Simaris Orbiter Display",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SimarisDucats",
+   "status": "over",
+   "context": "TennoCon 2019",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "500 Orokin Ducats",
+     "id": "/Lotus/Types/Items/MiscItems/PrimeBucks",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "code": "SkillUp",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Skill Up Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSkillUp",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Smettbonia",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Smettbonia Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmettbonia",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Smoodie",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Smoodie Glyph W16",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmoodie",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Sn0wRC",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Sn0w RCGlyph W22",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSn0wRC",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SnootyDeath",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Snooty Death Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSnootyDeath",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SolarisUnited",
+   "status": "over",
+   "context": "Update 24 launch",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Lift Together Sigil",
+     "id": "/Lotus/Upgrades/Skins/Sigils/FortunaSigil",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SpaceNinja",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "One-time 20% Platinum discount",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SpaceWaifu",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Space Waifu Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpaceWaifu",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Spandy",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Spandy Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpandy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "SPECIALEFFECT",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Special Effect Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageSpecialEffectGlyph",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Str8opticroyal",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Str8opticroyal Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStr8opticroyal",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Strippin",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Strippin Glyph W13",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStrippin",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "StudioCyen",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Studio Cyen Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStudioCyen",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Styanax",
+   "status": "over",
+   "context": "Devstream 163",
+   "from": "2022-08-26",
+   "until": "2022-08-29T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "TacticalPotato",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tactical Potato Glyph New",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTacticalPotato",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Tanchan",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tanchan Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTanchan",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TBGKaru",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "TBGKaru Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTBGKaru",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Teawrex",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Teawrex Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTeawrex",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TennoBen",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tenno Ben",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoBen",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TennoCon2022",
+   "status": "over",
+   "context": "TennoCon/2022",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "220,000 Credits",
+     "id": "currency:Credits",
+     "count": 220000
+    },
+    {
+     "name": "22 Riven Slivers",
+     "id": "/Lotus/Types/Items/MiscItems/RivenFragment",
+     "count": 22
+    },
+    {
+     "name": "22,000 Kuva",
+     "id": "/Lotus/Types/Items/MiscItems/Kuva",
+     "count": 22000
+    }
+   ]
+  },
+  {
+   "code": "TennoSkoom",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Eagle Mod Pack",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TerminalBigFlip",
+   "status": "over",
+   "context": "Solaris United ARG reward",
+   "from": "2018-11-08",
+   "until": "2018-11-13T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Pop! K-Drive Scrawl",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TH3GR8D3SP41R",
+   "status": "over",
+   "context": "1999 ARG",
+   "from": "2024-11-25",
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Warframe: 1999 On-Lyne Poster",
+     "id": "/Lotus/Types/Items/ShipDecos/1999BoybandPoster",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TheDeadHaveDebts",
+   "status": "over",
+   "context": "Operation: Buried Debts promo",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Buried Debts Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageBuriedDebts",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TheGamio",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "The Gamio Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheGamio",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TheKengineer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "The Kengineer Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Thepanda8",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "ThePanda",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TinBears",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tin Bears Glyph W22",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTinBears",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TioMario",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tio Mario Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioMario",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TioRamon",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Tio Ramon Glyph W18",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioRamon",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Tortoise",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Wd_tortoise",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWDTortoise",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TotalN3wb",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Total N3wb Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayTotalN3wb",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TrashFrame",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Trash Frame Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTrashFrame",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Triburos",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Triburos Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTriburos",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Tweet4Tenno",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Nymphaea Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/Image2019Twitter",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Twila",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Twila Glyph W26",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTwila",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "TwoGrakata",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-Day Credit Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/CreditBoosterStoreItem",
+     "count": 3
+    },
+    {
+     "name": "3-day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "UnrealYuki",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Unreal Yuki Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUnrealYuki",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "UpsideDownSmore",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Upside Down Smore Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUpsideDownSmore",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "UreiFen",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Urei Fen Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUreiFen",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VAMP6X6X6X",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Warframe Madness",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWarframeMadness",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Vamppire",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Vamppire Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Varlinator",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Varlinator Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVarlinator",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VashCowaii",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Vash Cowaii Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVashCowaii",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Vernoc",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Vernoc Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVernoc",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ViceroyCyndr",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Viceroy Cyndr",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageViceroyCyndr",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VikHayes",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Vik Hayes Glyph",
+     "id": null,
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VoidCrystal",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "VoidFissureBR",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Void Fissure BRGlyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoidFissureBR",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Voli",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Voli Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoli",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VoltTheHero",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Volt The Hero Glyph W7",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoltTheHero",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Voruna",
+   "status": "over",
+   "context": null,
+   "from": "2026-04-01",
+   "until": "2026-04-16T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Voruna in Action Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/Warframes/VorunaActionGlyph",
+     "count": 1
+    },
+    {
+     "name": "Steadfast Dynar Bust",
+     "id": "/Lotus/Types/Items/ShipDecos/LisetPropWolfHeadStatueCDeco",
+     "count": 1
+    },
+    {
+     "name": "Steadfast Lycath Bust",
+     "id": "/Lotus/Types/Items/ShipDecos/LisetPropWolfHeadStatueDDeco",
+     "count": 1
+    },
+    {
+     "name": "Steadfast Raksh Bust",
+     "id": "/Lotus/Types/Items/ShipDecos/LisetPropWolfHeadStatueBDeco",
+     "count": 1
+    },
+    {
+     "name": "Steadfast Ulfrun Bust",
+     "id": "/Lotus/Types/Items/ShipDecos/LisetPropWolfHeadStatueADeco",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "VVhiteAngel",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "VVhite Angel Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorVVhiteAngel",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WalterDV",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Walter DVGlyph W27",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWalterDV",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Wanderbots",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Wanderbots Glyph W14",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWanderbots",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Warframe",
+   "status": "over",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "WarframeCommunityDiscord",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Warframe Community Discord Glyph W9",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCommunityDiscord",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WarframeRunway",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Warframe Runway Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWarframeRunway",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WarframeWiki",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Warframe Wiki Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoChronicler",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WarWithin",
+   "status": "over",
+   "context": "The War Within promo",
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Teshin Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTeshinVed",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Wealth",
+   "status": "over",
+   "context": null,
+   "from": "2020-05-22",
+   "until": "2020-05-26T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "3-Day Credit Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/CreditBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "WealWest",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Wealwest Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWealWest",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WF-Death-Battle",
+   "status": "over",
+   "context": "Death Battle crossover",
+   "from": null,
+   "until": "2022-07-20T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Excalibur Avalon Helmet",
+     "id": "/Lotus/Upgrades/Skins/Excalibur/ExcaliburHelmetAltStatless",
+     "count": 1
+    },
+    {
+     "name": "Excalibur In Action Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageExcaliburAction",
+     "count": 1
+    },
+    {
+     "name": "Tenno Color Palette",
+     "id": "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerDefaultsItemA",
+     "count": 1
+    },
+    {
+     "name": "Karak",
+     "id": "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle",
+     "count": 1
+    },
+    {
+     "name": "Prisma Skana",
+     "id": "/Lotus/Weapons/VoidTrader/PrismaSkana",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WF-GCX-2021",
+   "status": "over",
+   "context": "Gaming Community Expo 2021",
+   "from": "2021-06-16",
+   "until": "2021-08-22T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Thorac Syandana",
+     "id": "/Lotus/Upgrades/Skins/Scarves/InfScarfRibCage",
+     "count": 1
+    },
+    {
+     "name": "Matisse Color Palette",
+     "id": "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerTMobileItemA",
+     "count": 1
+    },
+    {
+     "name": "3-Day Affinity Booster",
+     "id": "/Lotus/Types/StoreItems/Boosters/AffinityBoosterStoreItem",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "WF-IRONMOUSE",
+   "status": "over",
+   "context": null,
+   "from": "2025-12-07",
+   "until": "2026-01-01T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": [
+    {
+     "name": "Daybreak Color Palette",
+     "id": "/Lotus/Types/StoreItems/SuitCustomizations/ColourPickerDaybreakItemA",
+     "count": 1
+    },
+    {
+     "name": "Ghost Kuaka Floof",
+     "id": "/Lotus/Types/Items/ShipDecos/Plushies/PlushyKuakaRare",
+     "count": 1
+    },
+    {
+     "name": "Awlspan Syandana",
+     "id": "/Lotus/Upgrades/Skins/Scarves/InfBatCape",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "WF20-4Gamer",
+   "status": "over",
+   "context": null,
+   "from": "2020-09-26",
+   "until": "2020-11-02T00:00:00+00:00",
+   "ends": "date",
+   "source": "https://wiki.warframe.com/w/Promo_Codes",
+   "rewards": []
+  },
+  {
+   "code": "WideScreenJohn",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Widescreen John Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWidescreenJohn",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Woxli",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Woxli Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWoxli",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "xBocchanVTx",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Bocchan_vt",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBocchanVT",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Xenogelion",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Xenogelion Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorXenogelion",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "XiaoGuang",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Xiao Guang",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXiaoGuang",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "XxVampixx",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Xx Vampixx Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXxVampixx",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "YourLuckyClover",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Your Lucky Clover Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageYourLuckyClover",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Zarionis",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Zarionis Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZarionis",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Zkoichi",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Zkoichi Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagezKoichi",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ZliDe",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Zli De",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZliDe",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "Zxpfer",
+   "status": "active",
+   "context": null,
+   "from": null,
+   "until": null,
+   "ends": "unknown",
+   "source": "https://wiki.warframe.com/w/Glyph",
+   "rewards": [
+    {
+     "name": "Zxpfer Glyph",
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZxpfer",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}
