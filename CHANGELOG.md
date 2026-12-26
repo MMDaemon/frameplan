@@ -2,6 +2,16 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.26.909 (2026-12-26)
+
+- Lässt ein Gegner etwas fallen, nennt Frameplan jetzt bis zu drei Missionen, in denen du ihn triffst, mit dem Grund dafür. Das ist eine Schätzung aus den Daten des Wikis und steht auch so da.
+- „Locked“ steht nur noch da, wo kein bekannter Weg offen ist, und nennt mehr Voraussetzungen: die vier Zugänge zur Void, Saturn, Neptune, Pluto und Veil Proxima mit dem nötigen Intrinsics-Rang, den Mastery Rank der Bounties, The New War für Narmer-Bounties.
+- Elite Deep und Elite Temporal Archimedea haben ihre eigene Freischaltung. Die Wochenplanung rechnet mit normalen Läufen.
+- Argon Crystal: Die Behälter in den Isolation Vaults stehen jetzt als Fundort dabei.
+- Promo-Codes: „Copied“ erscheint im Button, die Seite verrutscht nicht mehr. Als eingelöst markierst du einen Code jetzt in seinen Details, damit das nicht aus Versehen passiert.
+- Behoben: Belohnungen und Fraktionen ganz neuer Alerts hatten interne Namen („Tau Perita Resource Uncommon“ statt „Distilled Lashali“). Das galt auch für den 1999-Kalender.
+- Behoben: Anomaly Shard, Crisma Toroid und Javlok Capacitor standen fälschlich als im Dojo erforschbar da.
+
 ## 2026.12.26.893 (2026-12-26)
 
 - Die Details von Mods und Arcanes sagen jetzt, was sie bewirken, umschaltbar nach Rang (Wunsch aus dem Feedback). Für wenige haben die Spieldaten keinen Text; dann steht das dort.
