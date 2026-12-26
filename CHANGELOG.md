@@ -2,6 +2,14 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.26.893 (2026-12-26)
+
+- Die Details von Mods und Arcanes sagen jetzt, was sie bewirken, umschaltbar nach Rang (Wunsch aus dem Feedback). Für wenige haben die Spieldaten keinen Text; dann steht das dort.
+- Der **Guide** geht nach den Grundlagen weiter: Er nennt, was diese Woche verfällt und einem deiner Ziele hilft, was etwas Neues öffnet (Helminth, Deep und Temporal Archimedea), acht Arcanes zum Anfangen und den Steel Path Planet für Planet.
+- Neu im Guide: Du wählst eine Focus-Schule, die du zuerst fertig machst.
+- Für deine Hauptwaffen sagt der Guide, welcher Arcane Adapter noch fehlt und wo es ihn gibt.
+- Behoben: Der Duviri Circuit auf dem Steel Path sah auch ohne freigeschalteten Steel Path offen aus. Er steht jetzt als „Locked“ da.
+
 ## 2026.12.26.891 (2026-12-26)
 
 - Neue Seite **Guide**: Sie sagt, was als Nächstes sinnvoll ist, vom ersten Planeten an. Oben stehen die nächsten Schritte, darunter Mods in Phasen mit Zielrang sowie Waffen und Warframes, die sich jetzt lohnen.
