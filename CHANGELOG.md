@@ -2,6 +2,19 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.26.891 (2026-12-26)
+
+- Neue Seite **Guide**: Sie sagt, was als Nächstes sinnvoll ist, vom ersten Planeten an. Oben stehen die nächsten Schritte, darunter Mods in Phasen mit Zielrang sowie Waffen und Warframes, die sich jetzt lohnen.
+- Starthilfen im Guide: Handel, Slots, Platinum, Wochenaufgaben und typische Fallen. In den Einstellungen unter „Start help“ immer oder nie anzeigen.
+- „Don't buy it“ warnt vor Bauplänen, die du durch Junctions und Quests noch geschenkt bekommst.
+- Overview zeigt oben deine Etappen und höchstens drei nächste Schritte. „Available now“ heißt jetzt „Blueprints to buy“.
+- Ein möglicher Mastery Rank Test steht jetzt auf Overview, Guide und Mastery.
+- „Recommended first“ hebt auf Journey und Mods hervor, womit du am besten anfängst.
+- Fundorte von Ressourcen, Items und Captura-Szenen einzeln nachgeprüft: mehr Wege, mit Preisen, Rängen und Mengen, zum Beispiel für Ducats, Booster, Entrati-Token und das Lazulite Toroid.
+- Behoben: Fortuna und die Orb Vallis, Eidolon-Splitter und einige Läden sahen für neue Spieler schon offen aus. Sie stehen jetzt als „Locked“ da, mit dem Weg dorthin.
+- Behoben: Copernics und Pustrels gelten als nicht mehr erhältlich, Volatile Motes nur noch als Belohnung ihrer Operation.
+- Die Seite überträgt nur noch etwa ein Zehntel der Daten; das hilft vor allem auf dem Handy.
+
 ## 2026.12.25.871 (2026-12-25)
 
 - Mehr zu sammeln, mit Fundort, soweit bekannt: Captura-Szenen, Somachord-Lieder und Simulacrum-Räume (Lore & Codex), Orbiter-Segmente, Landing Craft und 116 weitere Dekorationen (Decorations).
