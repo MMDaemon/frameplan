@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.31.927 (2026-12-30)
+
+- Neue Detailfenster: links Bild, Stand und Aktionen, rechts der nächste Schritt und alle Wege. „Next step“ nennt das Eine, was jetzt zu tun ist. Fertige, noch zu levelnde und im Bau befindliche Items zeigen ihre Teile mit Herkunft, Fische und Ayatan-Sterne haben jetzt auch Details.
+- Rechte Spalte: nur noch, was endet oder zurückgesetzt wird und dir noch etwas bringt („Ending soon“, „Today“, „This week“). Was der Spielstand weiß, hakt sich selbst ab. Blöcke und Zeilen kannst du anordnen und ausblenden.
+- Die Seite lädt schneller, vor allem am Handy: Details kommen erst beim Öffnen.
+- Sperren nennen die ganze Kette der Quests und Junctions, die noch fehlen. Ergänzt oder korrigiert unter anderem für Kuva Lich, Sister of Parvos, Sanctuary Onslaught und zehn Quests.
+- Behoben: Core, Bracket und Stabilizer der Hounds hatten „keine Quelle bekannt“; sie kommen von den Sisters of Parvos.
+- Behoben: Für Atramentum und Citrines Kristalle waren die Mengen je Lauf zu klein angesetzt.
+
 ## 2026.12.26.909 (2026-12-26)
 
 - Lässt ein Gegner etwas fallen, nennt Frameplan jetzt bis zu drei Missionen, in denen du ihn triffst, mit dem Grund dafür. Das ist eine Schätzung aus den Daten des Wikis und steht auch so da.
