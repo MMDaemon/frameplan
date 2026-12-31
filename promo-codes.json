@@ -1,6 +1,6 @@
 {
  "format": 1,
- "checked": "2026-12-25",
+ "checked": "2026-12-31",
  "codes": [
   {
    "code": "1999-QUINCY",
@@ -455,7 +455,7 @@
    "rewards": [
     {
      "name": "BRDiscord Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBRCommunityDiscord",
      "count": 1
     }
    ]
@@ -1005,7 +1005,7 @@
   },
   {
    "code": "D4NK3R",
-   "status": "active",
+   "status": "over",
    "context": null,
    "from": null,
    "until": null,
@@ -1197,7 +1197,7 @@
   },
   {
    "code": "DillyFrame",
-   "status": "active",
+   "status": "over",
    "context": null,
    "from": null,
    "until": null,
@@ -2097,7 +2097,7 @@
    "rewards": [
     {
      "name": "Im7he Clown Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIm7heClown",
      "count": 1
     }
    ]
@@ -3360,7 +3360,7 @@
    "rewards": [
     {
      "name": "Pandaahh Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePandaahhhhh",
      "count": 1
     }
    ]
@@ -4769,7 +4769,7 @@
    "rewards": [
     {
      "name": "The Kengineer Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKengineer",
      "count": 1
     }
    ]
@@ -4785,7 +4785,7 @@
    "rewards": [
     {
      "name": "ThePanda",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageThePandaNEight",
      "count": 1
     }
    ]
@@ -5030,7 +5030,7 @@
    "rewards": [
     {
      "name": "Vamppire Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVamppire",
      "count": 1
     }
    ]
@@ -5110,7 +5110,7 @@
    "rewards": [
     {
      "name": "Vik Hayes Glyph",
-     "id": null,
+     "id": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCleoNaturin",
      "count": 1
     }
    ]

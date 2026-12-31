@@ -2,6 +2,15 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.31.935 (2026-12-31)
+
+- Farmen und Kaufen gehören jetzt zusammen: Droppen Teile an einem Ort, an dem du auch die Währung für ihren Laden verdienst (Citrine, Follie, Nokko, Narin …), plant Frameplan beides als Ganzes. Farme, bis die Währung alles Fehlende abdeckt, dann kaufe den Rest. Jede Währung steht mit Bestand und Bedarf dabei. Neu in dieser Planung: Corufell und Steflos.
+- Alle Rotationen einer Mission zählen als ein Lauf, die Zeiten sind dadurch realistischer.
+- Bei Bounties nennt Frameplan die Rotation mit der besten Chance (für einzelne Teile von Nokko und Arbucep: C mit 10 % statt B mit 2,5 %).
+- Behoben: Tyana Pass und Munio stehen jetzt als Mirror Defense da, Yuvarium und Circulus als Conjunction Survival.
+- Behoben: Das Seitenmenü zeigt keine Seiten mehr, deren Inhalt du im Spiel noch nicht kennst (aus dem Feedback).
+- Behoben: Promo-Codes, die das Spiel ablehnt, stehen als abgelaufen da, und Codes, deren Belohnung du schon hast, als erledigt (aus dem Feedback).
+
 ## 2026.12.31.927 (2026-12-30)
 
 - Neue Detailfenster: links Bild, Stand und Aktionen, rechts der nächste Schritt und alle Wege. „Next step“ nennt das Eine, was jetzt zu tun ist. Fertige, noch zu levelnde und im Bau befindliche Items zeigen ihre Teile mit Herkunft, Fische und Ayatan-Sterne haben jetzt auch Details.
