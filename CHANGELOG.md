@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.31.946 (2026-12-31)
+
+- Neu: Hattest du schon einmal einen Kuva Lich, eine Sister of Parvos oder eine Technocyte Coda, gibt es dafür jetzt eine Aktivität. Sie zeigt den laufenden Gegner mit den Missionen, die er besetzt, deine passenden Mods mit ihren Ladungen und alle früheren Gegner. Solange einer läuft, steht auch in „Right now“ eine kurze Zeile.
+- Neu: Für Lich und Sister siehst du dort, welches deiner Warframes welches Bonus-Element für die Waffe ergibt.
+- Neu: Bei Kuva-, Tenet- und Coda-Waffen stehen der Bonus und wie viele Verschmelzungen (Valence Fusion) bis 60 % fehlen. Hast du ein zweites Exemplar, sagt Frameplan, was das Verschmelzen bringt und mit welchem du anfangen solltest.
+- Behoben: Verbrauchte Requiem-, Antivirus- und Potency-Mods galten als voll ausgebaut, und für unverbrauchte wurde Endo verlangt. Jetzt zählen ihre Ladungen.
+
 ## 2026.12.31.939 (2026-12-31)
 
 - Neu: Der Daily Tribute zeigt deinen Login-Tag, den nächsten Meilenstein mit der Auswahl und was du später noch wählen kannst. Der Spielstand kennt deinen Login-Tag nicht genau. Trägst du den Zähler aus dem Spiel einmal ein, zählt Frameplan von dort weiter.

@@ -18,7 +18,7 @@ runtime from Digital Extremes' content server and are not part of Frameplan.
 |---|---|---|
 | Digital Extremes Public Export, drop tables, world state | items, recipes, regions, drops, live events | Warframe Content Policy |
 | [WFCD](https://github.com/WFCD) warframe-items, relic data, warframestat.us | item and drop data, world state | MIT (code and data packages) |
-| [WARFRAME Wiki](https://wiki.warframe.com) | where some mods come from, where enemies are met (texts and data in Frameplan, summarized or quoted) | [CC BY-SA](https://wiki.warframe.com/w/WARFRAME_Wiki:Licensing) — the wiki-derived texts in Frameplan are available under the same license |
+| [WARFRAME Wiki](https://wiki.warframe.com) | where some mods come from, where enemies are met (texts and data in Frameplan, summarized or quoted) | [CC BY-NC-SA 3.0](https://meta.weirdgloop.org/w/Meta:Copyrights) (revisions before 31 January 2025: CC BY-SA 3.0) — the wiki-derived texts in Frameplan are available under the same license |
 | [warframe.market](https://warframe.market) | item prices | used with its public API; not affiliated |
 | [AlecaFrame](https://alecaframe.com) | your inventory (read from its local file) | not affiliated; Frameplan never changes AlecaFrame's files |
 
