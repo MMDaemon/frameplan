@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2026.12.31.939 (2026-12-31)
+
+- Neu: Der Daily Tribute zeigt deinen Login-Tag, den nächsten Meilenstein mit der Auswahl und was du später noch wählen kannst. Der Spielstand kennt deinen Login-Tag nicht genau. Trägst du den Zähler aus dem Spiel einmal ein, zählt Frameplan von dort weiter.
+- Waffen, Mods und Kosmetik, die es nur als Daily Tribute gibt, sind gesperrt, bis du sie gewählt hast, und nennen den nächsten Tag, an dem sie zur Wahl stehen. Für diese Waffen plant Frameplan keine Teile mehr, denn sie kommen fertig gebaut.
+- Bei Cephalon Simaris steht dabei, dass er den Bauplan einer solchen Waffe erst verkauft, wenn du sie als Daily Tribute gewählt hast.
+- Behoben: Scheitert das Laden neuer Drop-Tabellen, arbeitet Frameplan mit den zuletzt geladenen weiter.
+
 ## 2026.12.31.935 (2026-12-31)
 
 - Farmen und Kaufen gehören jetzt zusammen: Droppen Teile an einem Ort, an dem du auch die Währung für ihren Laden verdienst (Citrine, Follie, Nokko, Narin …), plant Frameplan beides als Ganzes. Farme, bis die Währung alles Fehlende abdeckt, dann kaufe den Rest. Jede Währung steht mit Bestand und Bedarf dabei. Neu in dieser Planung: Corufell und Steflos.
