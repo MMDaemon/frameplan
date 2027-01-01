@@ -2,6 +2,13 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2027.1.1.948 (2027-01-01)
+
+- Neu: Läuft bei dir gerade eine Technocyte Coda, zeigt Frameplan, wie weit die Malware Disinfection ist, welche Antivirus-Mods schon ausgeschlossen sind und was als Nächstes dran ist.
+- Neu: Bei einem laufenden Kuva Lich oder einer Sister of Parvos siehst du die Stufe und für jeden Platz im Parazon, welche Requiem-Mod stimmt oder schon ausgeschlossen ist. Das konnten wir noch nicht an einem echten laufenden Lich oder einer Sister prüfen: Passt etwas nicht, melde es bitte über das Feedback.
+- Neu: Bei 55 Belohnungen von Lich, Sister und Coda (Ephemeras, Siegel, Embleme, Emotes, Floofs und Poster) steht jetzt, wie du sie bekommst. Ein Teil davon galt bisher als nicht frei erhältlich.
+- Verbessert: Belohnungen, an die du noch nicht herankommst, sind als gesperrt markiert und nennen, was dir dafür fehlt.
+
 ## 2026.12.31.946 (2026-12-31)
 
 - Neu: Hattest du schon einmal einen Kuva Lich, eine Sister of Parvos oder eine Technocyte Coda, gibt es dafür jetzt eine Aktivität. Sie zeigt den laufenden Gegner mit den Missionen, die er besetzt, deine passenden Mods mit ihren Ladungen und alle früheren Gegner. Solange einer läuft, steht auch in „Right now“ eine kurze Zeile.
