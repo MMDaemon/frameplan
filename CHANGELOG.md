@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2027.1.1.955 (2027-01-01)
+
+- Neu: Die K-Drive-Rennen sind eine eigene Aktivität mit Fortschritt. Die Details zeigen alle 30 Rennen mit Toren, Standing, Startkosten und dem K-Drive-Teil, das es dort gibt.
+- Neu: Die Ludoplex-Spiele haben eine eigene Gruppe in Lore & Codex, mit Händler und Preis. Jedes Frame-Fighter-Fragment nennt seinen Planeten.
+- Neu: The Icebind steht als Wochenaufgabe zum Abhaken bereit.
+- Neu: Für die Figuren im Kinemantik Instant Messenger (KIM) siehst du deinen Rang und den nächsten Schritt, ohne Gesprächsinhalte und ohne Antwort-Tipps.
+- Neu: Fehlen deinen Zielen Ressourcen, die Extraktoren bringen, sagt eine tägliche Aufgabe, welcher Extraktor auf welchen Planeten sollte und welcher sich besser erholt. Laufende Extraktoren erkennt Frameplan nicht, hake die Aufgabe deshalb selbst ab.
+- Neu: Atragraph Mods haben eine eigene Gruppe unter Cosmetics, dazu einen Hinweis in den Details der passenden Mods. Der Spielstand verrät nicht, welche du schon hast, deshalb hakst du sie selbst ab.
+- Behoben: Vier K-Drive-Teile galten ohne Vox Solaris als erreichbar, und das Ludoplex stand in der falschen Region.
+- Behoben: Bei Postern, Glyphen und Honoria aus den Spielen und Rennen steht jetzt, wie du sie bekommst. Für das Caliber Chicks 2 Poster ist noch kein Weg bekannt.
+
 ## 2027.1.1.948 (2027-01-01)
 
 - Neu: Läuft bei dir gerade eine Technocyte Coda, zeigt Frameplan, wie weit die Malware Disinfection ist, welche Antivirus-Mods schon ausgeschlossen sind und was als Nächstes dran ist.
