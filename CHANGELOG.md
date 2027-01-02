@@ -2,6 +2,16 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2027.1.2.976 (2027-01-02)
+
+- Neu: Der Abschnitt „Limited time“ zeigt auf vielen Seiten, was es nur gerade gibt und bald wieder weg ist, zum Beispiel bei Baro, Varzia oder in einem laufenden Event. Was zuerst endet, steht oben. Bekommst du etwas auch auf einem dauerhaften Weg, bleibt es an seinem Platz, und die Kachel sagt dir, wie lange das Angebot läuft.
+- Neu: Daily & Weekly, Rotations und Events haben ein Suchfeld.
+- Verbessert: Alle Listen sind gleich aufgebaut. Oben wählst du, was du sehen willst, daneben zum Beispiel die Quelle, und jede Liste lässt sich sortieren.
+- Verbessert: Die Abschnitte stehen überall in derselben Reihenfolge: zuerst, was du sofort tun kannst, dann was nur begrenzt läuft, danach der Rest. Was du hast oder nicht mehr bekommst, steht am Ende.
+- Verbessert: Frameplan berechnet deine Daten fast doppelt so schnell, und lange Listen wie Mods und Cosmetics erscheinen deutlich schneller.
+- Behoben: Cosmetics und Dekorationen aus einem Event standen unter „Only during an event“, auch wenn das Event gerade lief.
+- Behoben: Die Relikte von Requiem und Vanguard haben jetzt ein Bild.
+
 ## 2027.1.2.965 (2027-01-02)
 
 - Neu: Die Seite Railjack (unter Inventory) zeigt Geschütze, Bauteile, Ordnance, Wracks und Crew deines Schiffs. Zu jedem Teil steht dort, was du hast, was du als Nächstes reparieren oder fusionieren kannst und wo die höchste Stufe droppt. Das Ziel „jedes Teil in höchster Stufe“ lässt sich in den Einstellungen abschalten.
