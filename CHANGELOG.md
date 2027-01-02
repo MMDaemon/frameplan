@@ -2,6 +2,17 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2027.1.2.982 (2027-01-02)
+
+- Neu: Die Seite Mastery zeigt in einem Balken, wo du stehst, was leicht erreichbar ist (was du hast und noch leveln kannst, und was die Foundry fertig macht), was heute höchstens möglich ist und was erst künftige Updates bringen. Darunter stehen die kommenden Ränge. Du kannst zwischen den nächsten fünf Rängen und dem ganzen Weg wechseln.
+- Neu: Mods, Items und Arcanes zeigen deinen Stand in einem einzigen Balken, zum Beispiel bei Mods: auf Maximum, im Besitz, noch zu holen.
+- Verbessert: Alle Listenseiten sind ruhiger. Auswahl, Sortierung und Einstellungen stehen hinter „Filter“, Erklärungen hinter „About this page“, und deine Liste beginnt deutlich weiter oben. Auf der Seite Surplus findest du auch die Regeln zum Verkaufen und Behalten hinter „Filter“.
+- Verbessert: Die Farben haben eine feste Bedeutung. Auf den Kacheln heißt Orange, dass dir etwas fehlt, und Blau, dass du jetzt etwas tun kannst. Alles andere bleibt unauffällig und hat ein eigenes Symbol.
+- Verbessert: Die Kacheln sind kompakter und wiederholen nicht mehr, was schon in der Überschrift steht.
+- Behoben: Die zwölf Missionen von The Perita Rebellion und The Fornax fehlten in der Mastery-Summe. Sie bringen zusammen bis zu 4.000 Punkte.
+- Behoben: Bei Ayatan-Skulpturen und Ressourcen fehlten Wege, zum Beispiel für die Anasa-Skulptur. Was es nicht mehr gibt, ist jetzt so gekennzeichnet.
+- Behoben: „Zurück“ landet auf langen Seiten wieder genau an der alten Stelle.
+
 ## 2027.1.2.976 (2027-01-02)
 
 - Neu: Der Abschnitt „Limited time“ zeigt auf vielen Seiten, was es nur gerade gibt und bald wieder weg ist, zum Beispiel bei Baro, Varzia oder in einem laufenden Event. Was zuerst endet, steht oben. Bekommst du etwas auch auf einem dauerhaften Weg, bleibt es an seinem Platz, und die Kachel sagt dir, wie lange das Angebot läuft.
