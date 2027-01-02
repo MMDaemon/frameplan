@@ -2,6 +2,19 @@
 
 The newest version first. Each release's notes are written by `tools.release`.
 
+## 2027.1.2.965 (2027-01-02)
+
+- Neu: Die Seite Railjack (unter Inventory) zeigt Geschütze, Bauteile, Ordnance, Wracks und Crew deines Schiffs. Zu jedem Teil steht dort, was du hast, was du als Nächstes reparieren oder fusionieren kannst und wo die höchste Stufe droppt. Das Ziel „jedes Teil in höchster Stufe“ lässt sich in den Einstellungen abschalten.
+- Neu: Die Seite Intrinsics (unter Progression) zeigt die Klassen von Railjack und Drifter mit Rang, freien Punkten und dem, was jeder Rang kostet und bringt.
+- Neu: Plexus-Mods haben auf der Seite Mods eine eigene Gruppe.
+- Neu: Rivens stehen auf der Seite Mods. Bei verdeckten siehst du Aufgabe, Fortschritt und gute Orte, bei aufgedeckten Werte, Güte des Wurfs, passende Waffen und die Kosten des nächsten Cycle.
+- Neu: Jede Insel zeigt auch, was du von dort schon hast. Wo nichts mehr zu holen ist, steht sie unter „Done“.
+- Neu: Unter „Assassins“ stehen immer alle Jäger, mit dem Weg zur Death Mark und ob du sie gerade trägst.
+- Neu: Fehlen dir Kubrows oder Kavats, hilft Frameplan bei der Zucht: Zutaten, freier Platz, Dauer und was deine Imprints bringen.
+- Verbessert: Fast alle Dinge haben jetzt ein Bild. Bisher fehlte es bei über 800. Wo es kein eigenes gibt, steht ein passendes Ersatzbild. Nur 25 Cosmetics (vor allem Frisuren) bleiben ohne.
+- Behoben: Die Focus-Fähigkeiten zeigten weiße Quadrate, manche Dinge das Bild eines anderen, und Vox Solaris das Zeichen von Solaris United.
+- Behoben: Die Wege zu Cards und Chips von The Fornax stimmen jetzt. Viele Waffenwerte sind auf dem aktuellen Stand des Spiels.
+
 ## 2027.1.1.955 (2027-01-01)
 
 - Neu: Die K-Drive-Rennen sind eine eigene Aktivität mit Fortschritt. Die Details zeigen alle 30 Rennen mit Toren, Standing, Startkosten und dem K-Drive-Teil, das es dort gibt.
